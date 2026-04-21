@@ -1,0 +1,4 @@
+rq==1.16.2
+redis==5.0.6
+minio==7.2.8
+# demucs  # Uncomment for real stem separation (requires ~4GB download + ffmpeg)

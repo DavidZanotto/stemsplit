@@ -1,0 +1,24 @@
+apiVersion: skaffold/v4beta6
+kind: Config
+metadata:
+  name: stemsplit
+build:
+  local:
+    useDockerCLI: true
+  artifacts:
+    - image: stemsplit-frontend
+      context: frontend
+      docker:
+        dockerfile: Dockerfile
+    - image: stemsplit-api
+      context: api
+      docker:
+        dockerfile: Dockerfile
+    - image: stemsplit-worker
+      context: worker
+      docker:
+        dockerfile: Dockerfile
+deploy:
+  kubectl:
+    manifests:
+      - k8s/*.yaml

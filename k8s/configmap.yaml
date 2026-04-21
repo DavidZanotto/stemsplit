@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: stemsplit-config
+  namespace: stemsplit
+data:
+  REDIS_URL: "redis://redis:6379"
+  MINIO_ENDPOINT: "minio:9000"
+  MINIO_ACCESS_KEY: "stemsplit"
+  MINIO_SECRET_KEY: "stemsplit123"
+  MINIO_BUCKET_UPLOADS: "uploads"
+  MINIO_BUCKET_STEMS: "stems"
